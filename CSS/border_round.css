@@ -1,0 +1,43 @@
+.solid{
+
+    width: 300px;
+    height:20px;
+    border: 3px solid blue;
+    border-style: solid;
+    align-items: center;
+    display: flex
+
+}
+
+.dashed{
+
+    width: 300px;
+    height:20px;
+    border: 3px red ;
+    border-style: dashed;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.rounded{
+
+    width: 300px;
+    height:20px;
+    border: 3px green ;
+    border-style: solid;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.circle{
+    width: 80px;
+    height:80px;
+    border: 3px solid purple ;
+    border-radius:50%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+}

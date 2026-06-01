@@ -1,0 +1,14 @@
+body {
+    background-color: lightyellow;
+    
+}
+
+h1 {
+  color: darkblue;
+  font-size: 32px;
+}
+
+p {
+    color: gray;
+     font-size: 16px;
+}
